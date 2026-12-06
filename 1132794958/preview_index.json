@@ -1,7 +1,7 @@
 {
   "qq_number": "2099624653",
   "group_number": "1132794958",
-  "updated_at": "2026-12-06T01:29:29+00:00",
+  "updated_at": "2026-12-06T01:30:19+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -355,13 +355,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "小梨-四叶纪元rh2.bdi",
-      "thumb": "小梨-四叶纪元rh2.bdi_py_26_light_thumb.png",
-      "full": "小梨-四叶纪元rh2.bdi_py_26_light_thumb.png",
-      "file_id": "f28005399325351aaf6328234df25af2"
-    },
-    {
-      "name": "乐妍底包",
       "file": "小梨-四叶纪元4.bdi",
       "thumb": "小梨-四叶纪元4.bdi_py_26_light_thumb.png",
       "full": "小梨-四叶纪元4.bdi_py_26_light_thumb.png",
@@ -387,6 +380,13 @@
       "thumb": "小梨-四叶纪元四.bds_py_26_light_thumb.png",
       "full": "小梨-四叶纪元四.bds_py_26_light_thumb.png",
       "file_id": "f47f18a7a53e6db4a1665ae7e8a3f3e7"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "小梨-四叶纪元rh2.bdi",
+      "thumb": "小梨-四叶纪元rh2.bdi_py_26_light_thumb.png",
+      "full": "小梨-四叶纪元rh2.bdi_py_26_light_thumb.png",
+      "file_id": "f28005399325351aaf6328234df25af2"
     }
   ]
 }
