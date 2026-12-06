@@ -1,7 +1,7 @@
 {
   "qq_number": "2099624653",
   "group_number": "1132794958",
-  "updated_at": "2026-12-06T01:25:45+00:00",
+  "updated_at": "2026-12-06T01:25:51+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -352,6 +352,13 @@
       "thumb": "小梨-四叶纪元rh2.bdi_py_26_light_thumb.png",
       "full": "小梨-四叶纪元rh2.bdi_py_26_light_thumb.png",
       "file_id": "f28005399325351aaf6328234df25af2"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "小梨-四叶纪元一.bds",
+      "thumb": "小梨-四叶纪元一.bds_py_26_light_thumb.png",
+      "full": "小梨-四叶纪元一.bds_py_26_light_thumb.png",
+      "file_id": "86f812cbc2f3ead6c4480ebb6a9a1b01"
     }
   ]
 }
