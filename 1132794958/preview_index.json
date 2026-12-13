@@ -1,7 +1,7 @@
 {
   "qq_number": "2099624653",
   "group_number": "1132794958",
-  "updated_at": "2026-12-13T09:36:16+00:00",
+  "updated_at": "2026-12-13T09:36:53+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -401,6 +401,13 @@
       "thumb": "小梨-落入恶魔泪腺3.bdi_py_26_light_thumb.png",
       "full": "小梨-落入恶魔泪腺3.bdi_py_26_light_thumb.png",
       "file_id": "f85d6221f0f5276c38a8285a912f6271"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "小梨-落入恶魔泪腺rh1.bdi",
+      "thumb": "小梨-落入恶魔泪腺rh1.bdi_py_26_light_thumb.png",
+      "full": "小梨-落入恶魔泪腺rh1.bdi_py_26_light_thumb.png",
+      "file_id": "908c02151c99a48d8cb0fb86234dc16f"
     }
   ]
 }
