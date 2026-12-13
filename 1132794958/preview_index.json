@@ -1,7 +1,7 @@
 {
   "qq_number": "2099624653",
   "group_number": "1132794958",
-  "updated_at": "2026-12-13T09:50:57+00:00",
+  "updated_at": "2026-12-13T09:52:19+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -425,13 +425,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "小梨-落入恶魔泪腺二.bds",
-      "thumb": "小梨-落入恶魔泪腺二.bds_py_26_light_thumb.png",
-      "full": "小梨-落入恶魔泪腺二.bds_py_26_light_thumb.png",
-      "file_id": "a2ffacf9497933b3196e7d6404d3f33f"
-    },
-    {
-      "name": "乐妍底包",
       "file": "小梨-落入恶魔泪腺融2_适配27.bdi",
       "thumb": "小梨-落入恶魔泪腺融2_适配27.bdi_py_26_light_thumb.png",
       "full": "小梨-落入恶魔泪腺融2_适配27.bdi_py_26_light_thumb.png",
@@ -457,6 +450,13 @@
       "thumb": "小梨-落入恶魔泪腺四.bds_py_26_light_thumb.png",
       "full": "小梨-落入恶魔泪腺四.bds_py_26_light_thumb.png",
       "file_id": "7ac49f1145278c974b2ae28867a17180"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "小梨-落入恶魔泪腺二.bds",
+      "thumb": "小梨-落入恶魔泪腺二.bds_py_26_light_thumb.png",
+      "full": "小梨-落入恶魔泪腺二.bds_py_26_light_thumb.png",
+      "file_id": "a2ffacf9497933b3196e7d6404d3f33f"
     }
   ]
 }
