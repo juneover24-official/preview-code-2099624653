@@ -1,7 +1,7 @@
 {
   "qq_number": "2099624653",
   "group_number": "1132794958",
-  "updated_at": "2026-12-13T10:39:15+00:00",
+  "updated_at": "2026-12-13T10:39:38+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -464,6 +464,13 @@
       "thumb": "苦水艮.bdi_py_26_light_thumb.png",
       "full": "苦水艮.bdi_py_26_light_thumb.png",
       "file_id": "95fbd472f353c5c5e14595db0e19f270"
+    },
+    {
+      "name": "苦水艮",
+      "file": "苦水艮二.bds",
+      "thumb": "苦水艮二.bds_py_26_light_thumb.png",
+      "full": "苦水艮二.bds_py_26_light_thumb.png",
+      "file_id": "141bd85b63f824d36bfa426e5b3aaa50"
     }
   ]
 }
