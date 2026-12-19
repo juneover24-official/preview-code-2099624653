@@ -1,7 +1,7 @@
 {
   "qq_number": "2099624653",
   "group_number": "1132794958",
-  "updated_at": "2026-12-19T01:53:56+00:00",
+  "updated_at": "2026-12-19T01:57:32+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -492,6 +492,13 @@
       "thumb": "小梨-白开水人格融1_适配27.bdi_py_26_light_thumb.png",
       "full": "小梨-白开水人格融1_适配27.bdi_py_26_light_thumb.png",
       "file_id": "91e9759e6134c79cef2a3302d33c7307"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "小梨-白开水人格3.bdi",
+      "thumb": "小梨-白开水人格3.bdi_py_26_light_thumb.png",
+      "full": "小梨-白开水人格3.bdi_py_26_light_thumb.png",
+      "file_id": "0b553f80fbddaf3d2aa8d6f26c2b61a4"
     }
   ]
 }
