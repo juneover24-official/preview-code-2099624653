@@ -1,7 +1,7 @@
 {
   "qq_number": "2099624653",
   "group_number": "1132794958",
-  "updated_at": "2026-12-19T02:05:57+00:00",
+  "updated_at": "2026-12-19T02:06:37+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -523,13 +523,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "小梨-白开水人格三.bds",
-      "thumb": "小梨-白开水人格三.bds_py_26_light_thumb.png",
-      "full": "小梨-白开水人格三.bds_py_26_light_thumb.png",
-      "file_id": "d8a7e94660e4d7cbd30440a8895b8ba0"
-    },
-    {
-      "name": "乐妍底包",
       "file": "小梨-白开水人格融2_适配27.bdi",
       "thumb": "小梨-白开水人格融2_适配27.bdi_py_26_light_thumb.png",
       "full": "小梨-白开水人格融2_适配27.bdi_py_26_light_thumb.png",
@@ -555,6 +548,13 @@
       "thumb": "小梨-白开水人格3.bdi_py_26_light_thumb.png",
       "full": "小梨-白开水人格3.bdi_py_26_light_thumb.png",
       "file_id": "0b553f80fbddaf3d2aa8d6f26c2b61a4"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "小梨-白开水人格三.bds",
+      "thumb": "小梨-白开水人格三.bds_py_26_light_thumb.png",
+      "full": "小梨-白开水人格三.bds_py_26_light_thumb.png",
+      "file_id": "d8a7e94660e4d7cbd30440a8895b8ba0"
     }
   ]
 }
