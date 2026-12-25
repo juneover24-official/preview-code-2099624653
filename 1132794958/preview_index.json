@@ -1,7 +1,7 @@
 {
   "qq_number": "2099624653",
   "group_number": "1132794958",
-  "updated_at": "2026-12-24T12:19:26+00:00",
+  "updated_at": "2026-12-25T13:47:46+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -565,13 +565,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "小梨-水茉系融闷_适配27.bdi",
-      "thumb": "小梨-水茉系融闷_适配27.bdi_py_26_light_thumb.png",
-      "full": "小梨-水茉系融闷_适配27.bdi_py_26_light_thumb.png",
-      "file_id": "d67b84475635a71998f25ce9f45ec0db"
-    },
-    {
-      "name": "乐妍底包",
       "file": "小梨-水茉系融脆_适配27.bdi",
       "thumb": "小梨-水茉系融脆_适配27.bdi_py_26_light_thumb.png",
       "full": "小梨-水茉系融脆_适配27.bdi_py_26_light_thumb.png",
@@ -611,6 +604,13 @@
       "thumb": "小梨-水茉系闷.bds_py_26_light_thumb.png",
       "full": "小梨-水茉系闷.bds_py_26_light_thumb.png",
       "file_id": "6978c77f1adb2cc6dd6946d627efbb35"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "小梨-水茉系融闷_适配27.bdi",
+      "thumb": "小梨-水茉系融闷_适配27.bdi_py_26_light_thumb.png",
+      "full": "小梨-水茉系融闷_适配27.bdi_py_26_light_thumb.png",
+      "file_id": "d67b84475635a71998f25ce9f45ec0db"
     }
   ]
 }
